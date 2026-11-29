@@ -1,68 +1,41 @@
-<h1 align="center">Hi 👋, I'm Syed Izhan</h1>
-
-<h3 align="center">Data Science | Artificial Intelligence | Machine Learning | Python</h3>
+<h1 align="center">Hi, I'm Syed Izhan</h1>
+<p align="center"><b>Data Scientist &amp; AI Developer</b> — I build AI systems that go from raw data to deployed products.</p>
 
 <p align="center">
-  I build data-driven applications and explore AI, machine learning, and analytics.
+  <a href="https://syed-izhan-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-10b981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/syed-izhan/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:izhanahamd@gmail.com"><img src="https://img.shields.io/badge/Email-111827?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
----
+## About
 
-### About Me
+- Machine learning and data science, from data cleaning to evaluated models and deployed apps
+- Generative and agentic AI: assistants, agentic workflows and "AI employee" automations
+- WhatsApp and booking AI assistants for clinics and salons in Pakistan and the UAE
+- Currently in the PIAIC Certified Agentic & Robotic AI Engineer program
+- Based in Karachi, available for remote work worldwide
 
-- Currently learning **Data Science, Machine Learning, Deep Learning, Generative AI and Agentic AI**
-- Interested in **Data Analysis, AI and intelligent applications**
-- I enjoy turning data into useful insights and building practical projects
-- Open to learning, collaboration and interesting technical projects
+## Tech stack
 
-### Featured Project
-
-**Spotify Artist Intelligence**
-
-Advanced Spotify streaming analytics dashboard covering artist performance, genres, countries, languages, collaborations, career longevity, Pareto analysis, correlation and statistical analysis.
-
-- [Live Demo](https://artist-stream-insight--izhanahamd.replit.app/)
-- [GitHub Repository](https://github.com/syedizhan007/spotify-artist-intelligence)
-
-### Connect With Me
-
-<p align="left">
-  <a href="https://github.com/syedizhan007" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/>
-  </a>
-  <a href="https://www.linkedin.com/in/syed-izhan/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" width="40" height="40"/>
-  </a>
+<p>
+  <img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,express,supabase,vercel,git&theme=dark" alt="Python, TypeScript, React, Next.js, Express, Supabase, Vercel, Git">
 </p>
 
-### Languages & Tools
+Data & ML: Pandas · NumPy · Scikit-Learn
 
-<p align="left">
-  <a href="https://www.python.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40"/>
-  </a>
-  <a href="https://pandas.pydata.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="40" height="40"/>
-  </a>
-  <a href="https://numpy.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="40" height="40"/>
-  </a>
-  <a href="https://scikit-learn.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-learn" width="40" height="40"/>
-  </a>
-  <a href="https://www.tensorflow.org/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="TensorFlow" width="40" height="40"/>
-  </a>
-  <a href="https://pytorch.org/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="PyTorch" width="40" height="40"/>
-  </a>
-  <a href="https://react.dev/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="40" height="40"/>
-  </a>
-  <a href="https://www.typescriptlang.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
-  </a>
+## Featured projects
+
+| Project | What it is |
+|---|---|
+| [ML Salary Predictor](https://github.com/syedizhan007/ml-salary-predictor) ([live](https://ml-salary-predictor.vercel.app)) | End-to-end salary-prediction pipeline: model comparison in Python, FastAPI backend, React dashboard |
+| [Spotify Artist Intelligence](https://github.com/syedizhan007/spotify-artist-intelligence) | Analytics dashboard for the streaming performance of 500 artists |
+| [AI Employee Atlas](https://github.com/syedizhan007/AI-Employee-Atlas) | Personal AI employee: Python watcher + Claude Code, logged in an Obsidian vault |
+| [AI Resume Analyzer](https://github.com/syedizhan007/ai-resume-analyzer) | Gemini-powered resume analysis with ATS score and improvement feedback |
+| [WhatsApp Toolkit](https://github.com/syedizhan007/whatsapp_toolkit) | WhatsApp automation dashboard with Supabase login and admin verification |
+
+## GitHub stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=syedizhan007&show_icons=true&theme=dark&hide_border=true&bg_color=0a0a0b&title_color=10b981&icon_color=10b981" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=syedizhan007&layout=compact&theme=dark&hide_border=true&bg_color=0a0a0b&title_color=10b981" alt="Top languages">
 </p>
